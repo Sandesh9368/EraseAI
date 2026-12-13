@@ -1,2 +1,2 @@
-# bgRemover
+# EraseAI
 Image background removal web application
